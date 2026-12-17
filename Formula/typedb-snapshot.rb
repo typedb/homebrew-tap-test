@@ -6,16 +6,16 @@
 class TypedbSnapshot < Formula
   desc "The power of programming, in your database"
   homepage "https://typedb.com"
-  version "06cd6eeaadc7409e1c0feacd68ebdc0599caf13c"
+  version "c9d49fa9b9be5655a5c7f411e06b0a12ee0e6e59"
 
   on_arm do
-    url "https://repo.typedb.com/public/public-snapshot/raw/names/typedb-all-mac-arm64/versions/06cd6eeaadc7409e1c0feacd68ebdc0599caf13c/typedb-all-mac-arm64-06cd6eeaadc7409e1c0feacd68ebdc0599caf13c.zip"
-    sha256 "9266efd5a5bac8435deb8344a9711f29f481a62b88a654da166faf1e42f5682a"
+    url "https://repo.typedb.com/public/public-snapshot/raw/names/typedb-all-mac-arm64/versions/c9d49fa9b9be5655a5c7f411e06b0a12ee0e6e59/typedb-all-mac-arm64-c9d49fa9b9be5655a5c7f411e06b0a12ee0e6e59.zip"
+    sha256 "d5316b03abd19878b34e8668507838695c4150dfd670f9ac689b37fc78e99f40"
   end
 
   on_intel do
-    url "https://repo.typedb.com/public/public-snapshot/raw/names/typedb-all-mac-x86_64/versions/06cd6eeaadc7409e1c0feacd68ebdc0599caf13c/typedb-all-mac-x86_64-06cd6eeaadc7409e1c0feacd68ebdc0599caf13c.zip"
-    sha256 "1c6d9e67d98690ce606dd6b4f7bf8c9ec6309630d38e45d9e8f272a1f7fbdf5e"
+    url "https://repo.typedb.com/public/public-snapshot/raw/names/typedb-all-mac-x86_64/versions/c9d49fa9b9be5655a5c7f411e06b0a12ee0e6e59/typedb-all-mac-x86_64-c9d49fa9b9be5655a5c7f411e06b0a12ee0e6e59.zip"
+    sha256 "7ec2ebf61b623c5c8fb0209b734f3cd8959d0e6d95d021038812ec9f92b6b3a9"
   end
 
   license "MPL-2.0"
